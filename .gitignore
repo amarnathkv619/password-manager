@@ -1,0 +1,8 @@
+# Runtime-generated sensitive files
+key.key
+master.txt
+password.txt
+
+# Python cache
+__pycache__/
+*.pyc
